@@ -1,0 +1,51 @@
+#hero * {
+	font-family: Montserrat;
+}
+.hero-ttl {
+	font-size: 3rem;
+	color: white;
+}
+#green {
+	color: orange;
+}
+.shopping-categories {
+	width: 900px;
+	display: flex;
+	justify-content: space-between;
+	padding: 0 50px;
+}
+.shopping-categories ul {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	padding: 10px 0;
+}
+.shopping-categories ul li:hover a {
+	color: orange;
+}
+
+/* .carousel {
+	animation: move-left 20s ease-in-out infinite;
+} */
+
+.cat-ttl {
+	display: flex;
+	/* justify-content: space-between; */
+	gap: 20px;
+	flex-wrap: nowrap;
+	text-wrap: nowrap;
+	width: 200px;
+	align-items: center;
+	padding: 10px 0;
+	color: white;
+}
+.shopping-categories ul::before {
+	content: "";
+	display: block;
+	width: 100%;
+	height: 2px;
+	background-color: orange;
+}
+.cat-ttl .fa-solid {
+	color: orange;
+}

@@ -1,0 +1,64 @@
+/* @import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"); */
+* {
+	font-family: Handlee;
+	padding: 0px;
+	margin: 0px;
+	text-decoration: none;
+	list-style: none;
+	box-sizing: border-box;
+}
+:root {
+	--bg-color: #eeeeee;
+	/* --bg-color: #d7d7d7; */
+	--orange: orange;
+	--header-bg: #fef3e2;
+	--dirty-green: #2a4759;
+}
+body {
+	background-color: var(--bg-color);
+}
+a {
+	color: white;
+}
+/* next section */
+
+.shop-more {
+	padding-top: 50px;
+	width: 900px;
+	margin: auto;
+}
+.shop-more button {
+	background-color: orange;
+	border-radius: 25px;
+}
+
+#hero {
+	width: 100;
+	background-color: var(--dirty-green);
+	padding: 20px;
+	display: flex;
+	justify-content: space-between;
+}
+@keyframes move-left {
+	0% {
+		margin-left: 0vw;
+	}
+	30% {
+		margin-left: 0vw;
+	}
+	33% {
+		margin-left: -100vw;
+	}
+	66% {
+		margin-left: -100vw;
+	}
+	69% {
+		margin-left: -200vw;
+	}
+	99% {
+		margin-left: -200vw;
+	}
+	100% {
+		margin-left: 0vw;
+	}
+}

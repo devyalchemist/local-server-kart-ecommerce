@@ -1,6 +1,11 @@
 import React from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faShirt } from "@fortawesome/free-solid-svg-icons";
+import {
+	faShirt,
+	faKitchenSet,
+	faLightbulb,
+} from "@fortawesome/free-solid-svg-icons";
+import "../assets/styles/hero.css";
 
 function Hero() {
 	return (
@@ -18,9 +23,7 @@ function Hero() {
 						</div>
 						<ul>
 							<li>
-								<a href="">
-									<i class="fa-solid fa-socks"></i>Hats
-								</a>
+								<a href="">Hats</a>
 							</li>
 							<li>
 								<a href="">Shoes</a>
@@ -38,7 +41,7 @@ function Hero() {
 					</div>
 					<div className="cat-2">
 						<div className="cat-ttl">
-							<i class="fa-solid fa-bars"></i>
+							<FontAwesomeIcon icon={faKitchenSet} />
 							<h3>Kitchen Essentials</h3>
 						</div>
 
@@ -62,8 +65,7 @@ function Hero() {
 					</div>
 					<div className="cat-3">
 						<div className="cat-ttl">
-							<i class="fa-solid fa-bars"></i>
-							<h3>Electronics</h3>
+							<FontAwesomeIcon icon={faLightbulb} /> <h3>Electronics</h3>
 						</div>
 
 						<ul>
