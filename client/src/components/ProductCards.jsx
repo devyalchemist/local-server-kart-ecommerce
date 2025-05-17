@@ -7,18 +7,27 @@ import {
 	faHeart,
 	faEye,
 	faCartShopping,
+	faPlus,
 } from "@fortawesome/free-solid-svg-icons";
 import techImage from "../assets/sliderImages/electronics.jpg";
-function ProductsCards({ title, color, cartInteract }) {
+function ProductsCards({
+	title,
+	color,
+	cartInteract,
+	clickedItem,
+	groupIndex,
+	techProducts,
+	interact,
+}) {
 	// const [isCarted, setCarted] = useState(false);
 
-	const techProducts = [
-		"Playstation",
-		"Television",
-		"Flashdrives",
-		"Keyboard",
-		"Mouse",
-	];
+	// const techProducts = [
+	// 	"Playstation",
+	// 	"Television",
+	// 	"Flashdrives",
+	// 	"Keyboard",
+	// 	"Mouse",
+	// ];
 	const styles = {
 		backgroundColor: `${color}`,
 	};
@@ -32,64 +41,8 @@ function ProductsCards({ title, color, cartInteract }) {
 	const interactiveIcons = [
 		{ icon: faHeart },
 		{ icon: faEye },
-		{ icon: faCartShopping },
+		{ icon: faPlus },
 	];
-
-	const [clickedItem, setClickedItem] = useState([
-		{
-			id: "",
-			clickedProductCardGroupIndex: "",
-			clickedProductCardIndex: "",
-			clickedItemIndex: "",
-			isCarted: false,
-		},
-	]);
-
-	function interact(index, productCardIndex) {
-		console.log(
-			`pp: ProductCardIndex: ${productCardIndex}, itemIndex: ${index}`
-		);
-		const isAvailable = clickedItem.some(
-			(e) =>
-				e.clickedProductCardIndex === productCardIndex &&
-				e.clickedItemIndex === index
-		);
-		if (index === 2) {
-			console.log(`isAvailable: ${isAvailable}`);
-			if (isAvailable) {
-				setClickedItem((prev) => {
-					const clickedItemIndex = prev.findIndex(
-						(e) =>
-							e.clickedItemIndex === index &&
-							e.clickedProductCardIndex === productCardIndex
-					);
-					console.log(clickedItemIndex);
-					const newArray = [...prev];
-					// newArray[clickedItemIndex].isCarted = false;
-					newArray[clickedItemIndex].isCarted =
-						!newArray[clickedItemIndex].isCarted;
-
-					cartInteract(index, productCardIndex, newArray);
-					console.log(newArray);
-					return newArray;
-				});
-			} else {
-				setClickedItem((prev) => {
-					const newArray = [
-						...prev,
-						{
-							clickedProductCardIndex: productCardIndex,
-							clickedItemIndex: index,
-							isCarted: true,
-						},
-					];
-					console.log(newArray);
-					cartInteract(index, productCardIndex, newArray);
-					return newArray;
-				});
-			}
-		}
-	}
 
 	return (
 		<>
@@ -102,7 +55,7 @@ function ProductsCards({ title, color, cartInteract }) {
 								<div key={i} style={styles} className="item-con">
 									<div className="item">
 										<div className="item-img">
-											<img src={techImage} alt="" />
+											<img src={imagePlaceholderSrc} alt="" />
 										</div>
 										<div className="interaction">
 											<div className="item-ttl">{e}</div>
@@ -112,6 +65,7 @@ function ProductsCards({ title, color, cartInteract }) {
 													return (
 														<div key={index} className="s-icon">
 															<FontAwesome
+																cardGroupIndex={groupIndex}
 																index={index}
 																productCardIndex={i}
 																clickedItem={clickedItem}

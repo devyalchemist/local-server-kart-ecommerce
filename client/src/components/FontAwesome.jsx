@@ -9,6 +9,7 @@ function FontAwesome({
 	productCardIndex,
 	clickedItem,
 	clickedStyle,
+	cardGroupIndex,
 }) {
 	// const isClicked = clickedItem.some(
 	// 	(e) =>
@@ -21,7 +22,8 @@ function FontAwesome({
 				(e) =>
 					e.isCarted &&
 					e.clickedProductCardIndex === productCardIndex &&
-					e.clickedItemIndex === index
+					e.clickedItemIndex === index &&
+					e.clickedProductCardGroupIndex === cardGroupIndex
 		  )
 		: false;
 	return (
@@ -29,7 +31,7 @@ function FontAwesome({
 			<FontAwesomeIcon
 				key={index}
 				style={isClicked ? clickedStyle : defaultStyle}
-				onClick={() => interact(index, productCardIndex)}
+				onClick={() => interact(index, productCardIndex, cardGroupIndex)}
 				icon={iconType}
 			/>
 		</>

@@ -19,7 +19,7 @@
 	min-width: 350px; /* or any width */
 	height: 100%;
 	/* background-color: var(--dirty-green); */
-	flex-shrink: 0; /* prevent shrinking */
+	/* flex-shrink: 0; prevent shrinking */
 	display: flex;
 	flex-direction: column;
 	position: relative;

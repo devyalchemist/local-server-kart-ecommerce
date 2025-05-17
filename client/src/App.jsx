@@ -6,12 +6,83 @@ import Hero from "./components/Hero";
 import ProductsCards from "./components/ProductCards";
 import Cart from "./components/Cart";
 import "./assets/styles/app.css";
+import PopularProducts from "./components/PopularProducts";
 
 function App() {
 	const [itemCount, setItemCount] = useState(0);
 	// const [clickedItem, setClickedItem] = useState([
 	// 	{ clickedProductCardIndex: "", clickedItemIndex: "", isCarted: false },
 	// ]);
+	const [clickedItem, setClickedItem] = useState([
+		{
+			id: "",
+			clickedProductCardGroupIndex: "",
+			clickedProductCardIndex: "",
+			clickedItemIndex: "",
+			isCarted: false,
+		},
+	]);
+	function itemInteract(index, productCardIndex, groupIndex) {
+		console.log(
+			`pp: ProductCardIndex: ${productCardIndex}, itemIndex: ${index}`
+		);
+		const isAvailable = clickedItem.some(
+			(e) =>
+				e.clickedProductCardIndex === productCardIndex &&
+				e.clickedItemIndex === index &&
+				e.clickedProductCardGroupIndex === groupIndex
+		);
+		if (index === 2) {
+			console.log(`isAvailable: ${isAvailable}`);
+			if (isAvailable) {
+				setClickedItem((prev) => {
+					const clickedItemIndex = prev.findIndex(
+						(e) =>
+							e.clickedItemIndex === index &&
+							e.clickedProductCardIndex === productCardIndex &&
+							e.clickedProductCardGroupIndex === groupIndex
+					);
+					console.log(clickedItemIndex);
+					const newArray = [...prev];
+					// newArray[clickedItemIndex].isCarted = false;
+					newArray[clickedItemIndex].isCarted =
+						!newArray[clickedItemIndex].isCarted;
+
+					interact(index, productCardIndex, newArray);
+					console.log(newArray);
+					return newArray;
+				});
+			} else {
+				setClickedItem((prev) => {
+					const newArray = [
+						...prev,
+						{
+							clickedProductCardGroupIndex: groupIndex,
+							clickedProductCardIndex: productCardIndex,
+							clickedItemIndex: index,
+							isCarted: true,
+						},
+					];
+					console.log(newArray);
+					interact(index, productCardIndex, newArray);
+					return newArray;
+				});
+			}
+		}
+	}
+	function clearCart() {
+		console.log("clicked");
+		setClickedItem([
+			{
+				id: "",
+				clickedProductCardGroupIndex: "",
+				clickedProductCardIndex: "",
+				clickedItemIndex: "",
+				isCarted: false,
+			},
+		]);
+		setItemCount(0);
+	}
 
 	function interact(index, productCardIndex, clickedItemArray) {
 		console.log(`this is the app: ${clickedItemArray}`);
@@ -39,9 +110,7 @@ function App() {
 		// 	}
 		// }
 	}
-	function clearCart() {
-		setItemCount(0);
-	}
+
 	let color = "#d7d7d7";
 	color = "white";
 	return (
@@ -50,18 +119,9 @@ function App() {
 			<MenuBar />
 			<Carousel />
 			<Hero />
-			<ProductsCards
-				cartInteract={interact}
-				title="Popular Products"
-				color={color}
-			/>
-			<ProductsCards
-				cartInteract={interact}
-				title="Popular Products"
-				color={color}
-			/>
-			{/* <PopularProducts title="Trending" color={color} />
-			<PopularProducts title="Electronics" color={color} /> */}
+
+			<PopularProducts clickedItem={clickedItem} itemInteract={itemInteract} />
+
 			<Cart clearCart={clearCart} itemCount={itemCount} />
 		</div>
 	);
