@@ -67,17 +67,17 @@
 .item-ttl {
 	flex: 2;
 	font-family: poppins;
-	font-size: 1rem;
+	font-size: 0.8rem;
 	width: 100%;
-	color: black;
+	color: rgb(57, 57, 57);
 	padding: 0 10px;
-	border-right: 1px solid gray;
+	border-right: 1px solid rgba(128, 128, 128, 0.505);
 }
 .interaction-icon {
 	flex: 3;
 	display: flex;
 	font-size: 1rem;
-	color: rgba(0, 0, 0, 0.323);
+	color: rgba(0, 0, 0, 0.126);
 	align-items: center;
 	padding: 0 20px;
 	justify-content: space-between;
@@ -102,4 +102,5 @@
 }
 .interaction-icon .s-icon:hover * {
 	color: var(--orange);
+	transform: scale(1.08);
 }
