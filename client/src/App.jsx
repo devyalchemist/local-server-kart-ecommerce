@@ -111,8 +111,8 @@ function App() {
 		// }
 	}
 
-	let color = "#d7d7d7";
-	color = "white";
+	// let color = "#d7d7d7";
+	// color = "white";
 	return (
 		<div>
 			<Header />
