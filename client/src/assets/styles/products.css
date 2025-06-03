@@ -1,0 +1,16 @@
+.items {
+	display: flex;
+	overflow-x: auto;
+	height: 400px;
+	overflow-y: hidden;
+	white-space: nowrap;
+	gap: 2rem; /* space between items */
+	/* padding: 1rem; */
+	scroll-behavior: smooth; /* optional: for smooth scroll effect */
+}
+.products {
+	padding: 20px;
+}
+.items::-webkit-scrollbar {
+	display: none; /* Chrome, Safari, Opera */
+}
