@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import Icon from "./Icon";
-import techImage from "../assets/sliderImages/electronics.jpg";
+import techImage from "../assets/Images/electronics.jpg";
 import fashionImage from "../assets/sliderImages/fashion-model.jpg";
 import fashionImageTwo from "../assets/sliderImages/fashion-wears.jpg";
 
