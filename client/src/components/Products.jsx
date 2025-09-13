@@ -1,6 +1,6 @@
 import React from "react";
 import ProductCard from "./ProductCard";
-import "../assets/styles/products.css";
+// import "../assets/styles/products.css";
 
 function Products({ setProduct, products, category }) {
 	return (

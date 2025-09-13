@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@theme {
+  --font-main: Poppins, sans-serif;
+  --font-text: Montserrat, sans-serif;
+  --color-main: #1b3a2c;
+  --color-component: #FF7F50;
+  --color-secondary: #ffb347;
+}

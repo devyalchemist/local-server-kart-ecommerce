@@ -9,8 +9,18 @@
 	scroll-behavior: smooth; /* optional: for smooth scroll effect */
 }
 .products {
-	padding: 20px;
+	padding: 50px 20px;
 }
 .items::-webkit-scrollbar {
 	display: none; /* Chrome, Safari, Opera */
+}
+.price {
+	position: absolute;
+	bottom: 100px;
+	left: 20px;
+	font-size: 0.8rem;
+	z-index: 3;
+	color: white;
+	padding: 10px;
+	background-color: rgba(228, 228, 228, 0.482);
 }

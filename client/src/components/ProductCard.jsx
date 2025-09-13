@@ -1,125 +1,144 @@
 import React, { useState } from "react";
-import "../assets/styles/productcard.css";
 import Icon from "./Icon";
+import techImage from "../assets/sliderImages/electronics.jpg";
+import fashionImage from "../assets/sliderImages/fashion-model.jpg";
+import fashionImageTwo from "../assets/sliderImages/fashion-wears.jpg";
+
 import {
-	faHeart,
-	faEye,
-	faPlus,
-	faMinus,
-	faShoppingBag,
-	faXmark,
+  faHeart,
+  faEye,
+  faPlus,
+  faMinus,
+  faShoppingBag,
+  faXmark,
 } from "@fortawesome/free-solid-svg-icons";
 
 function ProductCard({ product, setProduct }) {
-	const isCarted = product.quantity > 0;
-	const [quantity, setQuantity] = useState(0);
-	const maxCharacter = 12;
+  const isCarted = product.quantity > 0;
+  const [quantity, setQuantity] = useState(0);
+  const maxCharacter = 12;
 
-	const productName =
-		product.name.length > maxCharacter
-			? `${product.name.slice(0, maxCharacter)}...`
-			: product.name;
-	// const colorScheme = {
-	// 	defaultStyle: {
-	// 		color: "#fff",
-	// 	},
-	// 	clickedStyle: {
-	// 		color: "orange",
-	// 	},
-	// };
-	function handleResetQuantity() {
-		setQuantity(0);
-		setProduct(product, 0);
-	}
-	function handleClick() {
-		if (!isCarted) {
-			setProduct(product, quantity);
-			console.log("button clicked");
-		}
-	}
-	return (
-		<>
-			<div className="item-con">
-				<div className="item-img">
-					<img src={product.imgSrc} alt="" />
-				</div>
-				<div className="interaction">
-					<div className="card-heading">
-						<div className="item-ttl">{productName}</div>
-						<div className="interact-icons">
-							<span className="icon">
-								<Icon
-									iconType={faMinus}
-									setQuantity={() =>
-										setQuantity((prev) => (prev > 0 ? prev - 1 : prev))
-									}
-									index={1}
-								/>
-							</span>
-							<input
-								type="text"
-								className="quantity-input"
-								value={quantity}
-								onChange={(e) =>
-									setQuantity(
-										e.target.value < product.stock
-											? Number(e.target.value)
-											: product.stock
-									)
-								}
-							/>
-							<span className="icon">
-								<Icon
-									iconType={faPlus}
-									setQuantity={() =>
-										setQuantity((prev) =>
-											prev < product.stock ? prev + 1 : prev
-										)
-									}
-									index={2}
-								/>
-							</span>
-						</div>
-					</div>
+  const productName =
+    product.name.length > maxCharacter
+      ? `${product.name.slice(0, maxCharacter)}...`
+      : product.name;
 
-					<button className="add-to-cart" onClick={handleClick}>
-						{isCarted ? `Added ${product.quantity} items` : "Add to Cart"}
-						<span className="icon" style={isCarted ? { color: "red" } : null}>
-							<Icon
-								iconType={isCarted ? faXmark : faShoppingBag}
-								index={isCarted ? 3 : 0}
-								setQuantity={setQuantity}
-								resetQuantity={handleResetQuantity}
-							/>
-						</span>
-					</button>
-				</div>
-				<div className="interaction-icon">
-					<span className="icon">
-						{
-							<Icon
-								iconType={faEye}
-								index={1}
-								setQuantity={setQuantity}
-								resetQuantity={handleResetQuantity}
-							/>
-						}
-					</span>
-					<span className="icon">
-						{
-							<Icon
-								iconType={faHeart}
-								index={1}
-								setQuantity={setQuantity}
-								resetQuantity={handleResetQuantity}
-							/>
-						}
-					</span>
-				</div>
-				<div className="itemshade"></div>
-			</div>
-		</>
-	);
+  function handleResetQuantity() {
+    setQuantity(0);
+    setProduct(product, 0);
+  }
+
+  function handleClick() {
+    if (!isCarted) {
+      setProduct(product, quantity);
+    }
+  }
+
+  return (
+    <div className="relative h-[380px] w-[300px] flex-none overflow-hidden rounded-[40px]">
+      {/* Product Image */}
+      <div className="h-full w-full">
+        <img
+          src={fashionImage}
+          alt={product.name}
+          className="h-full w-full object-cover"
+        />
+      </div>
+
+      {/* Overlay Shade */}
+      <div className="absolute inset-0 rounded-[40px] bg-gradient-to-b from-[#2a47592f] via-[rgba(81,81,81,0.854)] to-transparent"></div>
+
+      {/* Interaction Container */}
+      <div className="absolute bottom-2 z-10 flex w-[90%] flex-col gap-2 px-2 py-3">
+        {/* Card Heading */}
+        <div className="flex w-full justify-between">
+          <div className="font-poppins w-1/2 border-r border-gray-400/50 px-2 text-[0.8rem] text-white">
+            {productName}
+          </div>
+
+          <div className="flex items-center gap-2 px-2">
+            <span className="flex h-4 w-4 items-center justify-center rounded-full bg-orange-500 text-[0.8rem] text-white">
+              <Icon
+                iconType={faMinus}
+                setQuantity={() =>
+                  setQuantity((prev) => (prev > 0 ? prev - 1 : prev))
+                }
+                index={1}
+              />
+            </span>
+
+            <input
+              type="text"
+              value={quantity}
+              onChange={(e) =>
+                setQuantity(
+                  e.target.value < product.stock
+                    ? Number(e.target.value)
+                    : product.stock,
+                )
+              }
+              className="w-[30px] rounded border-none px-1 py-[2px] text-center text-[0.5rem] outline-none"
+            />
+
+            <span className="flex h-4 w-4 items-center justify-center rounded-full bg-orange-500 text-[0.8rem] text-white">
+              <Icon
+                iconType={faPlus}
+                setQuantity={() =>
+                  setQuantity((prev) =>
+                    prev < product.stock ? prev + 1 : prev,
+                  )
+                }
+                index={2}
+              />
+            </span>
+          </div>
+        </div>
+
+        {/* Add to Cart Button */}
+        <button
+          onClick={handleClick}
+          className="font-poppins flex w-full justify-between rounded-[20px] bg-orange-500 px-6 py-2 text-white"
+        >
+          {isCarted ? `Added ${product.quantity} items` : "Add to Cart"}
+          <span
+            className={`flex items-center justify-center ${isCarted ? "text-red-500" : ""}`}
+          >
+            <Icon
+              iconType={isCarted ? faXmark : faShoppingBag}
+              index={isCarted ? 3 : 0}
+              setQuantity={setQuantity}
+              resetQuantity={handleResetQuantity}
+            />
+          </span>
+        </button>
+      </div>
+
+      {/* Price */}
+      <div className="absolute bottom-[120px] left-2 font-bold text-white">
+        ${product.amount}
+      </div>
+
+      {/* Interaction Icons */}
+      <div className="absolute top-2 right-2 left-2 z-20 flex items-center justify-between text-gray-200 transition-colors duration-200">
+        <span className="transition-transform duration-200 hover:text-orange-500">
+          <Icon
+            iconType={faEye}
+            index={1}
+            setQuantity={setQuantity}
+            resetQuantity={handleResetQuantity}
+          />
+        </span>
+        <span className="transition-transform duration-200 hover:text-orange-500">
+          <Icon
+            iconType={faHeart}
+            index={1}
+            setQuantity={setQuantity}
+            resetQuantity={handleResetQuantity}
+          />
+        </span>
+      </div>
+    </div>
+  );
 }
 
 export default ProductCard;

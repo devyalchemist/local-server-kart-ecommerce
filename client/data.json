@@ -1,0 +1,229 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "amount": 199,
+      "category": "fashion",
+      "name": "Classic Denim Jacket",
+      "quantity": 0,
+      "stock": 32,
+      "imgSrc": "https://placehold.co/600x400/png"
+    },
+    {
+      "id": 2,
+      "amount": 899,
+      "category": "electronics",
+      "name": "Wireless Headphones",
+      "quantity": 0,
+      "stock": 57,
+      "imgSrc": "https://placehold.co/600x400/png"
+    },
+    {
+      "id": 3,
+      "amount": 1299,
+      "category": "electronics",
+      "name": "Smartphone 12 Pro",
+      "quantity": 0,
+      "stock": 45,
+      "imgSrc": "https://placehold.co/600x400/png"
+    },
+    {
+      "id": 4,
+      "amount": 59,
+      "category": "fashion",
+      "name": "Leather Wallet",
+      "quantity": 0,
+      "stock": 88,
+      "imgSrc": "https://placehold.co/600x400/png"
+    },
+    {
+      "id": 5,
+      "amount": 249,
+      "category": "home",
+      "name": "Stainless Steel Kettle",
+      "quantity": 0,
+      "stock": 63,
+      "imgSrc": "https://placehold.co/600x400/png"
+    },
+    {
+      "id": 6,
+      "amount": 349,
+      "category": "fashion",
+      "name": "Running Sneakers",
+      "quantity": 0,
+      "stock": 74,
+      "imgSrc": "https://placehold.co/600x400/png"
+    },
+    {
+      "id": 7,
+      "amount": 499,
+      "category": "fashion",
+      "name": "Sports Hoodie",
+      "quantity": 0,
+      "stock": 52,
+      "imgSrc": "https://placehold.co/600x400/png"
+    },
+    {
+      "id": 8,
+      "amount": 1999,
+      "category": "electronics",
+      "name": "Tablet Pro 10.5",
+      "quantity": 0,
+      "stock": 39,
+      "imgSrc": "https://placehold.co/600x400/png"
+    },
+    {
+      "id": 9,
+      "amount": 149,
+      "category": "home",
+      "name": "LED Desk Lamp",
+      "quantity": 0,
+      "stock": 66,
+      "imgSrc": "https://placehold.co/600x400/png"
+    },
+    {
+      "id": 10,
+      "amount": 79,
+      "category": "fashion",
+      "name": "Cotton T-Shirt",
+      "quantity": 0,
+      "stock": 91,
+      "imgSrc": "https://placehold.co/600x400/png"
+    },
+    {
+      "id": 11,
+      "amount": 559,
+      "category": "electronics",
+      "name": "Bluetooth Speaker",
+      "quantity": 0,
+      "stock": 34,
+      "imgSrc": "https://placehold.co/600x400/png"
+    },
+    {
+      "id": 12,
+      "amount": 89,
+      "category": "fashion",
+      "name": "Baseball Cap",
+      "quantity": 0,
+      "stock": 76,
+      "imgSrc": "https://placehold.co/600x400/png"
+    },
+    {
+      "id": 13,
+      "amount": 1799,
+      "category": "electronics",
+      "name": "4K Action Camera",
+      "quantity": 0,
+      "stock": 42,
+      "imgSrc": "https://placehold.co/600x400/png"
+    },
+    {
+      "id": 14,
+      "amount": 149,
+      "category": "home",
+      "name": "Wall Clock Modern",
+      "quantity": 0,
+      "stock": 68,
+      "imgSrc": "https://placehold.co/600x400/png"
+    },
+    {
+      "id": 15,
+      "amount": 89,
+      "category": "fashion",
+      "name": "Silk Scarf",
+      "quantity": 0,
+      "stock": 55,
+      "imgSrc": "https://placehold.co/600x400/png"
+    },
+    {
+      "id": 16,
+      "amount": 999,
+      "category": "electronics",
+      "name": "Smartwatch Gen 4",
+      "quantity": 0,
+      "stock": 41,
+      "imgSrc": "https://placehold.co/600x400/png"
+    },
+    {
+      "id": 17,
+      "amount": 649,
+      "category": "electronics",
+      "name": "Gaming Mouse RGB",
+      "quantity": 0,
+      "stock": 59,
+      "imgSrc": "https://placehold.co/600x400/png"
+    },
+    {
+      "id": 18,
+      "amount": 289,
+      "category": "home",
+      "name": "Portable Blender",
+      "quantity": 0,
+      "stock": 61,
+      "imgSrc": "https://placehold.co/600x400/png"
+    },
+    {
+      "id": 19,
+      "amount": 109,
+      "category": "fashion",
+      "name": "Canvas Tote Bag",
+      "quantity": 0,
+      "stock": 87,
+      "imgSrc": "https://placehold.co/600x400/png"
+    },
+    {
+      "id": 20,
+      "amount": 3499,
+      "category": "electronics",
+      "name": "Laptop 15.6 inch",
+      "quantity": 0,
+      "stock": 26,
+      "imgSrc": "https://placehold.co/600x400/png"
+    },
+    {
+      "id": 21,
+      "amount": 139,
+      "category": "home",
+      "name": "Cushion Set",
+      "quantity": 0,
+      "stock": 72,
+      "imgSrc": "https://placehold.co/600x400/png"
+    },
+    {
+      "id": 22,
+      "amount": 229,
+      "category": "fashion",
+      "name": "Slim Fit Jeans",
+      "quantity": 0,
+      "stock": 60,
+      "imgSrc": "https://placehold.co/600x400/png"
+    },
+    {
+      "id": 23,
+      "amount": 115,
+      "category": "home",
+      "name": "Non-Stick Frying Pan",
+      "quantity": 0,
+      "stock": 79,
+      "imgSrc": "https://placehold.co/600x400/png"
+    },
+    {
+      "id": 24,
+      "amount": 599,
+      "category": "electronics",
+      "name": "Wireless Keyboard",
+      "quantity": 0,
+      "stock": 51,
+      "imgSrc": "https://placehold.co/600x400/png"
+    },
+    {
+      "id": 25,
+      "amount": 189,
+      "category": "fashion",
+      "name": "Wool Beanie Hat",
+      "quantity": 0,
+      "stock": 84,
+      "imgSrc": "https://placehold.co/600x400/png"
+    }
+  ]
+}

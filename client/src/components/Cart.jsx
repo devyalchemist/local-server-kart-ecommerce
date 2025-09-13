@@ -1,7 +1,6 @@
-import React from "react";
 import FontAwesome from "./FontAwesome";
 import { faCartShopping } from "@fortawesome/free-solid-svg-icons";
-import "../assets/styles/cart.css";
+// import "../assets/styles/cart.css";
 import { products as items } from "../assets/scripts/products";
 
 function Cart({ products, setProducts }) {

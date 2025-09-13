@@ -2,7 +2,7 @@ import React, { useEffect, useState, useRef } from "react";
 import { slider } from "../assets/sliderImages/sliderImages";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowLeft, faArrowRight } from "@fortawesome/free-solid-svg-icons";
-import "../assets/styles/carousel.css";
+// import "../assets/styles/carousel.css";
 
 function Carousel() {
 	const [styleSheet, setStyleSheet] = useState([]);
