@@ -2,7 +2,7 @@ import Carousel from "../components/Carousel";
 import Header from "../components/Header";
 import Box from "../ui/Box";
 import MenuBar from "../components/MenuBar";
-import electronicsImg from "../assets/images/electronics.jpg";
+import electronicsImg from "../assets/Images/electronics.jpg";
 import Hero from "../components/Hero";
 import Banner from "../components/Banner";
 import products from "../data/products.json";
