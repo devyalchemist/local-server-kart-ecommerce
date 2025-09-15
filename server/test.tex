@@ -1,0 +1,191 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based on: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} 
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.75in}
+\addtolength{\evensidemargin}{-0.75in}
+\addtolength{\textwidth}{1.5in}
+\addtolength{\topmargin}{-.8in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small#3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+  \item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \textit{\small#1} & \textit{\small #2} \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \small#1 & #2 \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Gospel Ugwuja} \\ \vspace{.5pt}
+    \small +234 906 609 4162 $|$ 
+    \href{mailto:devyalchemist@gmail.com}{\underline{devyalchemist@gmail.com}} $|$ 
+    \href{https://github.com/devyalchemist}{\underline{github: @devyalchemist}} $|$
+    \href{https://www.linkedin.com/in/gospel-ugwuja-devyalchemist/}{\underline{linkedIn: Ugwuja Gospel}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {University of Lagos}{Lagos, Nigeria}
+  {Bachelor of Science in Computer Engineering}{January 2022 -- Present}
+    \resumeSubheading
+    {Kings College, Lagos}{Lagos, Nigeria}{West African Examination Certification}{September 2014 -- November 2020}
+    \resumeItemListStart
+      \resumeItem{Relevant Coursework: Mathematics, Physics, Electronics, Software Engineering, Data Structures \& Algorithms, OOP, ML}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{
+    \item{
+      \textbf{Languages}{: HTML5, CSS, JavaScript, Nodejs, EJS, Python, C++, SQL, Java, MATLAB.} \\
+      \textbf{Frameworks}{: React(Next.js), Express, Bash, Tailwind, Redux, Supabase API,  Bootstrap, Node.js(Express).} \\
+      \textbf{Developer Tools}{: Git, Arduino, Postman, Wokwi IDE.} \\ 
+      \textbf{Database}{: MySQL, PostgreSQL, Redis, Supabase.} \\ 
+      \textbf{CI/CD}{: GitHub Actions.}
+    }
+  }
+\end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Software Engineering Intern}{March 2024 -- September 2024}
+    {\href{https://nithub.unilag.edu.ng/}{Nithub}}{Nigeria}
+    \resumeItemListStart
+      \resumeItem{Implemented code splitting and lazy loading, reducing initial bundle size by 35\% and improving first contentful paint..}
+      \resumeItem{Optimized component rendering with React.memo and useCallback, preventing redundant re-renders and enhancing UI responsiveness.}
+      \resumeItem{Analyzed render performance with React Profiler, reducing component re-renders by 40\% and enabling smoother real-time UI interactions.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Redkeep}{July 2025 -- September 2025}
+    {\href{https://the-red-keep-app.onrender.com/}{Link}}{}
+    \resumeItemListStart
+      \resumeItem{Designed and implemented the database to run on Supabase}
+      \resumeItem{Worked out the backend authentication using google Oauth token and client from google console API and working with the npm package Strategy for local managing the email and password authentication and sessions.\%.}
+      \resumeItem{Integrated the OpenLibrary API to dynamically fetch and display book covers, ensuring accurate metadata for user collections.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {PizzaHut}{June 2025 - July 2025}
+    {\href{https://pizza-app-murex-eight.vercel.app/}{Link}}{}
+    \resumeItemListStart
+      \resumeItem{Implemented a modular React file structure, aligning with industry-standard best practices for scalable frontends.}
+      \resumeItem{Integrated Redux for global state management, ensuring consistent data flow and efficient pizza order handling.}
+      \resumeItem{Developed protected routes to restrict access for unauthenticated users, strengthening application security.}
+      \resumeItem{Utilized React Router for seamless SPA navigation, including form handling and error validation across routes.}
+    \resumeItemListEnd
+    
+   \resumeSubheading
+    {WeatherPedia}{June 2025 - June 2025}
+    {\href{https://weather-app-n7hb.onrender.com/}{Link}}{}
+    \resumeItemListStart
+      \resumeItem{Engineered a Node.js backend leveraging native core modules (fs, writeSync), ensuring lightweight and dependency-minimal server logic.}
+      \resumeItem{Implemented backend logic to generate dynamic QR codes, linking users to relevant Wikipedia pages for contextual location insights.}
+      \resumeItem{Delivered a fullstack workflow, combining API integration, backend processing, and frontend presentation in a cohesive system.}
+     
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Fundamentals of Deep Learning}{2025}
+    {NVIDIA}{\href{http://learn.nvidia.com/certificates?id=-JFa1MhZRQWRYL3FLvifgg}{\underline{View Certificate}}}
+    
+  \resumeSubheading
+    {Accelerating Data Pipelines}{2025}
+    {NVIDIA}{\href{https://learn.nvidia.com/certificates?id=ThVWWBC8Tw-E4WrgdK2bgw#}{\underline{View Certificate}}}
+\resumeSubHeadingListEnd
+
+\end{document}

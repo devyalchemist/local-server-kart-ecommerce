@@ -1,21 +1,11 @@
 import { configureStore } from "@reduxjs/toolkit";
+import productsSlice from "./features/products/ProductsSlice";
+// import { getProducts } from "./features/products/ProductsSlice";
 
 const store = configureStore({
-	reducer: {
-		user: accountReducer,
-		customer: customerReducer,
-	},
+  reducer: {
+    products: productsSlice,
+  },
 });
-
-//older declaration of the store:
-// const rootReducer = combineReducers({
-// 	account: accountReducer,
-// 	customer: customerReducer,
-// });
-
-// const store = createStore(
-// 	rootReducer,
-// 	composeWithDevTools(applyMiddleware(thunk))
-// );
 
 export default store;

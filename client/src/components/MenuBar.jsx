@@ -35,7 +35,7 @@ function MenuBar() {
               type="text"
               placeholder="search top products"
               required
-              className="w-full border-[0.5px] border-black px-4 py-1 text-base text-black outline-none"
+              className="border-black/0.8 w-full border-[0.5px] bg-white px-4 py-1 text-base text-black outline-none"
             />
             <label
               form="search-products-form"
@@ -47,7 +47,7 @@ function MenuBar() {
           </div>
 
           {/* Topics navigation */}
-          <div className="flex-6">
+          <div className="hidden flex-6 sm:flex">
             <ul className="flex justify-around">
               <li className="mt-0.5 px-5 py-2 transition ease-in-out hover:text-orange-500">
                 <a
@@ -85,14 +85,6 @@ function MenuBar() {
           </div>
 
           {/* Authenticate button */}
-          <div className="flex flex-1 justify-end">
-            <a
-              href="/authenticate"
-              className="rounded-full border border-white px-5 py-2 transition ease-in-out hover:border-transparent hover:bg-orange-500"
-            >
-              Sign in
-            </a>
-          </div>
 
           {/* Theme controller */}
           <div className="flex-1">
